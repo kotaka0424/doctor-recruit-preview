@@ -1,0 +1,22 @@
+{
+  "content.html": {
+    "sha256": "9f34b1087eaae9aaaf4271130a3fae5ac49caebfce6be8ed6b4e7537e8ce28b4",
+    "chars": 23201,
+    "bytes": 32511
+  },
+  "custom.css": {
+    "sha256": "adc1a52b38701068587eac5f1c6a0f07915d8a864f0d557cd50839d0c472d380",
+    "chars": 32427,
+    "bytes": 32427
+  },
+  "head.html": {
+    "sha256": "c04e66d774b9884d8add112d9f1f787e09b9d9e6dc202a1d2b6a9cc56b46a683",
+    "chars": 1640,
+    "bytes": 2308
+  },
+  "footer.html": {
+    "sha256": "b1292be77fab37cdc08f28786536475119c73bce720f812462a8c16e3739bee9",
+    "chars": 2039,
+    "bytes": 2069
+  }
+}
